@@ -1,0 +1,25 @@
+<!-- ============================================
+  문제 공감 섹션 (고객의 고민을 대신 말해주기)
+  치환 변수:
+  {{BG_COLOR}} {{SUB_COLOR}} {{PROBLEM_TITLE}} {{PROBLEM_LIST}}
+============================================ -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:500px;margin:0 auto;background:#ffffff;">
+  <tr>
+    <td style="padding:40px 20px 20px;text-align:center;">
+      <p style="margin:0 0 8px;font-size:14px;font-weight:600;color:{{SUB_COLOR}};letter-spacing:0.5px;">
+        이런 고민 있으셨죠?
+      </p>
+      <h2 style="margin:0;font-size:22px;line-height:1.5;font-weight:700;color:#222;">
+        {{PROBLEM_TITLE}}
+      </h2>
+    </td>
+  </tr>
+  <tr>
+    <td style="padding:8px 20px 32px;">
+      <!-- {{PROBLEM_LIST}} 자리에 아래 형식 반복 삽입 -->
+      <div style="background:{{BG_COLOR}};border-radius:12px;padding:16px 18px;margin-bottom:10px;font-size:16px;line-height:1.6;color:#444;">
+        😥 "고민 문구가 여기에 들어갑니다"
+      </div>
+    </td>
+  </tr>
+</table>
